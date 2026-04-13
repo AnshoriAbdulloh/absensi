@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --blue-dark: #006270;
+  --blue-medium: #009394;
+  --blue-soft: #00e0c7;
+}
+
+.bg-blue-dark {
+  background-color: var(--blue-dark);
+}
+.bg-blue-medium {
+  background-color: var(--blue-medium);
+}
+.bg-blue-soft {
+  background-color: var(--blue-soft);
+}
+
+@font-face {
+  font-family: dm_sans;
+  src: url(./assets/font/DMSans-Medium.ttf);
+}
+
+@theme {
+  --font-dm_sans-medium: dm_sans;
+}
