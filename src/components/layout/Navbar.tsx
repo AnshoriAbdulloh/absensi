@@ -3,7 +3,7 @@ import { RiUserLine } from "react-icons/ri";
 export default function Navbar() {
   return (
     <nav
-      className={`sticky top-0 z-50 bg-white lg:w-5xl md:w-3xl sm:w-160 w-[90%] flex justify-between items-center border h-14`}
+      className={`sticky top-0 z-50 bg-white container xl:px-10 px-5  flex justify-between items-center h-14`}
     >
       <h1>LOREM</h1>
       <ul className={`sm:flex hidden gap-4`}>

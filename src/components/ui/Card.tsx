@@ -1,11 +1,33 @@
 import type { ReactNode } from "react";
+import type { IconType } from "react-icons";
 
-export default function Card({ children }: { children: ReactNode }) {
+interface CardProps {
+  heading?: ReactNode;
+  Icon?: IconType;
+  children?: ReactNode;
+  button?: ReactNode;
+  className?: string;
+}
+
+export default function Card({
+  heading,
+  Icon,
+  children,
+  button,
+  className = "",
+}: CardProps) {
   return (
     <div
-      className={`relative bg-white p-10 rounded-4xl h-80 shadow-sm shadow-gray-300`}
+      className={`bg-white rounded-3xl p-6 shadow-sm border border-gray-100 flex flex-col transform transition duration-300! hover:-translate-y-3.5 ${className}`}
     >
-      {children}
+      <div className='flex flex-col gap-3 mb-4'>
+        {Icon && <Icon className={`text-4xl`} />}
+        {heading && <h3 className='text-lg font-semibold'>{heading}</h3>}
+      </div>
+
+      <div className=' mb-4'>{children}</div>
+
+      {button && <div>{button}</div>}
     </div>
   );
 }
