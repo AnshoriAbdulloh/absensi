@@ -4,11 +4,11 @@ import { RiFileListLine } from "react-icons/ri";
 import { MdOutlinePlace } from "react-icons/md";
 import { TbClockHour3 } from "react-icons/tb";
 
-export default function Services() {
+export default function WhyUs() {
   return (
-    <section className={`w-screen bg-cyan-50 grid place-items-center `}>
+    <section className={` w-full bg-cyan-50 grid place-items-center pb-10`}>
       <div className={`container xl:px-10 p-5 flex flex-col items-center `}>
-        <h1 className={` text-center sm:text-6xl text-4xl py-4`}>
+        <h1 className={` text-center sm:text-6xl text-4xl py-10`}>
           Pelayanan Kami
         </h1>
         <div

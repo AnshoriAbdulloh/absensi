@@ -3,9 +3,9 @@ import Office from "../../assets/img/office.png";
 export default function Hero() {
   return (
     <section
-      className={`grid lg:grid-cols-2 grid-cols-1 md:h-[calc(100vh-56px)] container xl:px-10 px-5  `}
+      className={`grid lg:grid-cols-2 grid-cols-1  container xl:px-10 px-5  `}
     >
-      <div className={` flex flex-col my-auto  h-fit `}>
+      <div className={` flex flex-col my-auto h-fit `}>
         <h1 className={`xl:text-8xl leading-none md:text-[86px] text-6xl mb-3`}>
           Lorem Ipsum Dolor Sit Amet
         </h1>
