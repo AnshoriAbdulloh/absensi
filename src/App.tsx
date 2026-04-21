@@ -13,9 +13,7 @@ export default function App() {
       className={`min-h-screen w-full  flex flex-col items-center **:transition-all **:duration-500 **:ease-in-out font-dm_sans-medium `}
     >
       <Navbar />
-      <main
-        className={`flex flex-col items-center w-full border border-red-500`}
-      >
+      <main className={`flex flex-col items-center w-full`}>
         <Hero />
         <WhyUs />
         <Rate />

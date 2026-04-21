@@ -8,28 +8,34 @@ export default function Service() {
           Pelayanan Kami
         </h3>
         <div
-          className={`bg-blue-medium p-8 rounded-3xl max-w-200 w-full mx-auto grid grid-cols-[20%_80%] gap-y-10 place-items-center`}
+          className={`bg-blue-medium sm:p-15 p-10 rounded-3xl max-w-200 w-full mx-auto`}
         >
-          <RiCustomerService2Fill
-            className={`bg-white rounded-md box-content p-2 text-5xl`}
-          />
-          <div className={`text-white text-3xl `}>
-            Konsultasi Mudah
-            <p className={`text-[15px]`}>
-              Konsultasikan masalah anda dan kami akan arahkan dengan solusi
-              yang tepat sesuai dengan yang anda inginkan.
-            </p>
+          {" "}
+          <div className={`flex gap-x-4 gap-y-10 place-items-center mb-4`}>
+            <RiCustomerService2Fill
+              className={`bg-white rounded-md box-content p-2 sm:text-5xl text-3xl shrink-0 self-start mt-2`}
+            />
+            <div className={`text-white sm:text-2xl text-[22px] `}>
+              Konsultasi Mudah
+              <p className={`sm:text-[15px] text-[14px]`}>
+                Konsultasikan masalah anda dan kami akan arahkan dengan solusi
+                yang tepat sesuai dengan yang anda inginkan.
+              </p>
+            </div>
           </div>
-          <RiServiceLine
-            className={`bg-white rounded-md box-content p-2 text-5xl`}
-          />
-          <div className={`text-white text-3xl `}>
-            Panduan Mahir
-            <p className={`text-[15px]`}>
-              Kami akan pandu anda menyelesaikan masalah secara bertahap sampai
-              anda tahu persis solusi dan pemecahan masalahnya, supaya anda
-              dapat dengan mahir menggunakannya.
-            </p>
+          <div className={` flex gap-x-4 gap-y-10 place-items-center`}>
+            {" "}
+            <RiServiceLine
+              className={`bg-white rounded-md box-content p-2 sm:text-5xl text-3xl shrink-0 self-stretch mt-2`}
+            />
+            <div className={`text-white sm:text-2xl text-[22px]`}>
+              Panduan Mahir
+              <p className={`sm:text-[15px] text-[14px]`}>
+                Kami akan pandu anda menyelesaikan masalah secara bertahap
+                sampai anda tahu persis solusi dan pemecahan masalahnya, supaya
+                anda dapat dengan mahir menggunakannya.
+              </p>
+            </div>
           </div>
         </div>
       </div>

@@ -25,7 +25,7 @@ export default function Card({
         {heading && <h3 className='text-lg font-semibold'>{heading}</h3>}
       </div>
 
-      <div className=' mb-4'>{children}</div>
+      <div className=' mb-4 text-[15px]'>{children}</div>
 
       {button && <div>{button}</div>}
     </div>
